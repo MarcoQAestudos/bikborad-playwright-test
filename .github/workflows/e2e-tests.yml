@@ -24,7 +24,7 @@ jobs:
       run: npx playwright install --with-deps
 
     - name: Run Playwright tests
-      run: npx E2E test
+      run: npx playwright test
       
     - uses: actions/upload-artifact@v5
       if: ${{ !cancelled() }}
